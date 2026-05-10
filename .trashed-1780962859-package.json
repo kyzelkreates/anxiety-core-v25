@@ -1,0 +1,42 @@
+{
+  "name": "anxietycore",
+  "version": "10.0.0",
+  "description": "AnxietyCore — AI-powered behaviour engineering platform. Rewire anxiety in 30 days using CBT, ACT, and adaptive intelligence.",
+  "private": true,
+  "homepage": "https://anxietycore.com",
+  "keywords": [
+    "anxiety",
+    "cbt",
+    "mental-health",
+    "wellness",
+    "coaching",
+    "supabase",
+    "pwa"
+  ],
+  "author": {
+    "name": "Ciaran Matthew Kelly",
+    "email": "admin@anxietycore.com"
+  },
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "npx serve . -p 3000 --single",
+    "start": "npx serve . -p 3000 --single",
+    "preview": "npx serve . -p 4000 --single",
+    "lint": "echo 'No build step — pure static SPA'",
+    "build": "echo 'No build required — deploy root directory directly'",
+    "validate": "node -e \"const fs=require('fs'); ['index.html','config.js','storage.js','data.js','auth.js','sw.js','manifest.json'].forEach(f=>{if(!fs.existsSync(f)){console.error('MISSING:',f);process.exit(1);}else{console.log('OK:',f);}}); console.log('All required files present.');\"",
+    "sql:master": "echo 'Run sql/01_master_setup.sql in Supabase SQL Editor'",
+    "sql:intelligence": "echo 'Run sql/02_intelligence_schema.sql in Supabase SQL Editor'"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
